@@ -20,7 +20,7 @@ MAXSDK   ?= $(PS2MAX)/libs/maxsdk
 MAXSDK_OUT ?= $(PS2MAX)/build/libs/maxsdk
 # DEMO=1: the Descent 3 demo (its data: d3demo.hog), built apart
 DEMO     ?= 0
-LIBOUT   := $(PS2MAX)/build/apps/descent3
+LIBOUT   := $(PS2MAX)/build/games/descent3
 # MEMLOG=1 (below) builds apart too
 OUT      ?= $(LIBOUT)$(if $(filter 1,$(DEMO)),-demo)-vm$(if $(filter 1,$(MEMLOG)),-memlog)
 all: $(OUT)/descent3.elf

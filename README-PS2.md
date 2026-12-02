@@ -6,7 +6,7 @@ Descent 3 1.5.0 (the GPL source release, tag `v1.5.0`, branch `ps2`) built for t
 
 ```
 make cxxlib                          picolibc (POSIX I/O) and libc++ for the port (once)
-make [DEMO=1]                        $(OUT)/descent3.elf (build/apps/descent3[-demo])
+make [DEMO=1]                        $(OUT)/descent3.elf (build/games/descent3[-demo])
 make DEMO=1 FRAMES=300 PLAY=1 ARGS="-pilot ps2 -loadlevel polaris.d3l"
                                      a test run: a picture (host:descent3.tga) after 300
                                      frames of play, then the end marker
